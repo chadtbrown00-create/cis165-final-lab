@@ -1,11 +1,9 @@
 # AI Reflection
 
-I used ChatGPT to help me understand the requirements for this final lab and work through the C++ program. I also used it to help troubleshoot a file-opening problem in OnlineGDB.
+I used ChatGPT as a reference to review the lab requirements and troubleshoot a file-opening issue during testing. I wrote and tested the program using C++17.
 
-One decision I made was to use insertion sort with parallel arrays. This allowed me to sort the student names while keeping their IDs and GPAs connected to the correct names.
+I chose insertion sort because it is a simple and effective way to organize a small number of student records. I used parallel arrays to store the student names, IDs, and GPAs. When a student name moves during sorting, the corresponding ID and GPA move with it, keeping each record accurate.
 
-I tested the program using the assigned records in alphabetical order and reverse alphabetical order. I also restored the original records and checked the final output. The results matched the expected alphabetical order, and the student information stayed together.
+I tested the program with the original records, already-sorted records, reverse alphabetical records, and a separate set of fictional records. I also tested the program with the input file missing to verify that the error handling worked correctly. The results matched the expected output in each test.
 
-One thing I learned was how insertion sort works and how arrays can be used to organize related information. I also learned how fstream can read information from one file and write the results to another file.
-
-I still need more practice understanding how the sorting process moves values between array positions without losing the original information.
+This lab strengthened my understanding of insertion sort, parallel arrays, file handling with `fstream`, and output formatting with `iomanip` and `setw`. It also reinforced the importance of testing programs with different inputs rather than relying on one successful run.
